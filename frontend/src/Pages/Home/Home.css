@@ -1,0 +1,139 @@
+/* ./Pages/Home.css */
+
+.home {
+  background: #263a6a;
+  color: #E2E8F0;
+  padding-bottom: 2rem;
+}
+
+.category-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* 🔥 Banner Section */
+.banner{
+    height:65vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.banner-content{
+    background:rgba(0,0,0,.45);
+    padding:30px;
+    border-radius:12px;
+}
+
+.banner-content h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.banner-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.banner-btn {
+  padding: 0.7rem 1.6rem;
+  background: #38BDF8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #0F172A;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.banner-btn:hover {
+  background: #7dd3fc;
+}
+
+/* 🛍 Categories */
+.categories {
+  margin-top: 3.5rem;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.8rem;
+  color: #38BDF8;
+  font-weight: 600;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.3rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.category-card {
+  background: #1E293B;
+  padding: 1.6rem;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  background: #2c3b50;
+}
+
+/* ⭐ Trending Products */
+.trending {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 220px));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 1.8rem auto 0;
+  justify-content: center;
+}
+
+
+.product-card {
+  background: #1E293B;
+  padding: 1.2rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.product-btn {
+  padding: 0.55rem 1.3rem;
+  background: #38BDF8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 0.6rem;
+  transition: 0.25s;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.product-btn:hover {
+  background: #7dd3fc;
+}

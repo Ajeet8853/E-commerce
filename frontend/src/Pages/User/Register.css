@@ -1,0 +1,26 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+}
+
+/* Wrapper with padding */
+.register-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 15px;   /* ✅ top-bottom gap */
+}
+
+/* Card */
+.register-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  margin: auto 0;       /* ✅ vertical centering with gap */
+}
+
+.register-card h3 {
+  font-weight: bold;
+  color: #2c5364;
+}

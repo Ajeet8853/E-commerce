@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #044687df;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Slider ===== */
+#heroSlider {
+  width: 100%;
+}
+
+.slider-img {
+  height: 85vh;
+  object-fit: cover;
+}
+
+/* Overlay for better text readability */
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.carousel-caption {
+  bottom: 35%;
+  left: 8%;
+  right: auto;
+  text-align: left;
+  z-index: 2;
+}
+
+.carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  color: #e5e7eb;
+}
+
+/* ===== Product Cards ===== */
+.product-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card .card-body {
+  padding: 1.2rem;
+}
+
+.product-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Price & Discount */
+.price {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffd700;
+  margin: 6px 0;
+}
+
+.discount {
+  font-size: 0.95rem;
+  color: #00ffcc;
+  margin-bottom: 12px;
+}
+
+/* Buy Button */
+.buy-btn,
+.product-card button {
+  background: linear-gradient(90deg, #ff7a18, #ff5722);
+  color: #ffffff;
+  border-radius: 25px;
+  padding: 8px 22px;
+  border: none;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buy-btn:hover,
+.product-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(255, 122, 24, 0.6);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .slider-img {
+    height: 60vh;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-caption {
+    bottom: 25%;
+    left: 5%;
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.6rem;
+  }
+}
+
+

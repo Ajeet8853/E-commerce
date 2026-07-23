@@ -1,0 +1,16 @@
+.container img{
+    max-height:500px;
+    object-fit:cover;
+}
+
+h2{
+    font-weight:700;
+}
+
+.btn-success{
+    padding:10px 35px;
+}
+
+body{
+    color: azure;
+}
